@@ -1,0 +1,139 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 823.05444269344173,
+            "y": 174.50367592959287
+          },
+          "nodeIndex": "Costs",
+          "nodeLineageTag": "d82cf972-7b5a-47e6-a4f8-a89306a86cd7",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 376.64644847394493
+          },
+          "nodeIndex": "Customers",
+          "nodeLineageTag": "e211dade-e8d7-47ef-970f-d5b055b3005a",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 878.40778403140257,
+            "y": 654.23966222637353
+          },
+          "nodeIndex": "ListPrices",
+          "nodeLineageTag": "ac5b4f76-232e-4e29-84d5-17ba94d32137",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 623.17707743843027,
+            "y": 451.08123996761492
+          },
+          "nodeIndex": "Parts",
+          "nodeLineageTag": "d133a388-83c8-4cc0-a34a-b39a206b8069",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 364.1329161539087,
+            "y": -50
+          },
+          "nodeIndex": "Quotes",
+          "nodeLineageTag": "445059a6-dba2-4ae2-8ce6-e6f7f5108593",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 336.7231901434053,
+            "y": 249.40835224485193
+          },
+          "nodeIndex": "Requests",
+          "nodeLineageTag": "61ae2980-b6b2-4233-8891-d6b114c1e21d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1112.4077840314026,
+            "y": 430.35332876565985
+          },
+          "nodeIndex": "Rules",
+          "nodeLineageTag": "819ab538-249d-457c-b3cb-c686ba32fea2",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 249.47892806093444,
+            "y": 603.0614807549473
+          },
+          "nodeIndex": "Sales",
+          "nodeLineageTag": "1a94e710-4b51-415f-9593-28a34b803de1",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 691.713346484271,
+            "y": 882.70665753131971
+          },
+          "nodeIndex": "SuggestedPrices",
+          "nodeLineageTag": "84167f83-fac7-4fce-ac0e-7b16344a4847",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

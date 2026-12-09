@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "queuev08",
+  "position": {
+    "x": 776,
+    "y": 108,
+    "z": 8000,
+    "width": 488,
+    "height": 92,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Flags: margin under 30%. More than 25% from the area list price. More than 20% from the usual sold price. Latest cost 20% above average. Sold in fewer than 3 of the last 12 months. Example settings.",
+                    "textStyle": {
+                      "fontSize": "10pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

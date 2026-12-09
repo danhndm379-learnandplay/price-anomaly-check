@@ -1,0 +1,36 @@
+relationship a366ef51-9700-4062-852b-53a2f40319b6
+	fromColumn: Costs.PartNo
+	toColumn: Parts.PartNo
+
+relationship bfa3dbeb-d175-47ea-8861-740a8744ddb9
+	fromColumn: ListPrices.PartNo
+	toColumn: Parts.PartNo
+
+relationship cb62d618-2a9a-41f5-84ea-f07aaca459e2
+	fromColumn: Sales.PartNo
+	toColumn: Parts.PartNo
+
+relationship 1cbd9ec7-bb7d-4292-99ef-175546fc82c1
+	fromColumn: Quotes.PartNo
+	toColumn: Parts.PartNo
+
+relationship 3bbc3655-db1b-4b6d-9638-8b7cdfa68324
+	fromColumn: Requests.PartNo
+	toColumn: Parts.PartNo
+
+relationship 05c8c793-8931-4c0e-b267-dfe0940a28e0
+	fromColumn: SuggestedPrices.PartNo
+	toColumn: Parts.PartNo
+
+relationship 04e768a3-c84a-4d67-a423-f03840db64bd
+	fromColumn: Sales.CustomerID
+	toColumn: Customers.CustomerID
+
+relationship 9a83228e-3046-4cf0-9953-75bdb86f685c
+	fromColumn: Quotes.CustomerID
+	toColumn: Customers.CustomerID
+
+relationship 685fab15-9e11-4510-87d5-8855a85f99a1
+	fromColumn: Requests.CustomerID
+	toColumn: Customers.CustomerID
+

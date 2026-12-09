@@ -1,0 +1,39 @@
+table SuggestedPrices
+	lineageTag: 84167f83-fac7-4fce-ac0e-7b16344a4847
+
+	column PartNo
+		dataType: string
+		lineageTag: 8849b6e8-d0c2-4a1b-93fd-c34f82ea2e5a
+		summarizeBy: none
+		sourceColumn: PartNo
+
+	column MarketArea
+		dataType: string
+		lineageTag: 5cf3ff3e-9ed2-4b37-84b1-51bdc029fa2a
+		summarizeBy: none
+		sourceColumn: MarketArea
+
+	column SuggestedPrice
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 64efdfb2-387e-4e0d-be18-f31a75b5e334
+		summarizeBy: none
+		sourceColumn: SuggestedPrice
+
+	column Note
+		dataType: string
+		lineageTag: 76842a02-fdd6-44d8-bd0b-d85e9a2e0759
+		summarizeBy: none
+		sourceColumn: Note
+
+	partition SuggestedPrices = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "suggested_prices.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"PartNo", type text}, {"MarketArea", type text}, {"SuggestedPrice", type number}, {"Note", type text}}, "en-US")
+				in
+				    Typed
+

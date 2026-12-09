@@ -1,0 +1,50 @@
+table Costs
+	lineageTag: d82cf972-7b5a-47e6-a4f8-a89306a86cd7
+
+	measure 'Cost used' = MAX ( Costs[UnitCost] )
+		formatString: #,0.00
+		lineageTag: 61e51626-1bfb-485d-ad07-8e0f2b77a6a1
+
+	measure 'Average cost record' = CALCULATE ( MAX ( Costs[UnitCost] ), Costs[CostType] = "Average" )
+		formatString: #,0.00
+		lineageTag: 0d289e3d-ac55-4bf3-8f1c-b77f694fad58
+
+	column PartNo
+		dataType: string
+		lineageTag: ac527edb-40eb-44a3-9206-fae65d89a80d
+		summarizeBy: none
+		sourceColumn: PartNo
+
+	column CostType
+		dataType: string
+		lineageTag: cf82d502-1f06-4c58-94c1-6c40b65ca403
+		summarizeBy: none
+		sourceColumn: CostType
+
+	column UnitCost
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d3e8e0fc-a2ad-4c6b-ad15-2c13827af52b
+		summarizeBy: none
+		sourceColumn: UnitCost
+
+	column CostDate
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: e69278ba-f1d0-419e-b0f6-95dcaddb0983
+		summarizeBy: none
+		sourceColumn: CostDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Costs = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "costs.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"PartNo", type text}, {"CostType", type text}, {"UnitCost", type number}, {"CostDate", type date}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,61 @@
+table Quotes
+	lineageTag: 445059a6-dba2-4ae2-8ce6-e6f7f5108593
+
+	column QuoteID
+		dataType: string
+		lineageTag: 82b45f2d-156f-48af-9c5f-0d95d7d72edf
+		summarizeBy: none
+		sourceColumn: QuoteID
+
+	column QuoteDate
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: 2f586f0b-c9d0-4c59-aee8-b6868cd07b94
+		summarizeBy: none
+		sourceColumn: QuoteDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column PartNo
+		dataType: string
+		lineageTag: d676cf81-250c-4b80-b60e-4a78807bef80
+		summarizeBy: none
+		sourceColumn: PartNo
+
+	column CustomerID
+		dataType: string
+		lineageTag: f10ca6ff-c872-41c4-844a-a831b09448d0
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: a441e490-e703-4cd0-8e8b-b1cc70f60362
+		summarizeBy: none
+		sourceColumn: Quantity
+
+	column QuotedPrice
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3108bf78-2bad-499a-b5a5-0e3b97c0634a
+		summarizeBy: none
+		sourceColumn: QuotedPrice
+
+	column Outcome
+		dataType: string
+		lineageTag: 3616965d-7f95-4712-94df-82d3f48e4095
+		summarizeBy: none
+		sourceColumn: Outcome
+
+	partition Quotes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "quotes.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"QuoteID", type text}, {"QuoteDate", type date}, {"PartNo", type text}, {"CustomerID", type text}, {"Quantity", Int64.Type}, {"QuotedPrice", type number}, {"Outcome", type text}}, "en-US")
+				in
+				    Typed
+

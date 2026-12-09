@@ -1,0 +1,5 @@
+expression DataFolder = "C:\Users\Public\price-anomaly-check\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 69a827e8-5826-4745-96f5-f32e0b494fe4
+
+	annotation PBI_ResultType = Text
+

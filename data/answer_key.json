@@ -1,0 +1,486 @@
+{
+ "sales_rows_in_file": 2805,
+ "sales_rows_after_cleaning": 2781,
+ "requests": {
+  "R-001": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-002": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-003": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-004": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-005": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-006": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-007": {
+   "planted": "low price, new customer",
+   "NextStep": "3. Question the price"
+  },
+  "R-008": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-009": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-010": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-011": {
+   "planted": "thin history",
+   "NextStep": "4. Check the data"
+  },
+  "R-012": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-013": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-014": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-015": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-016": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-017": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-018": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-019": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-020": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-021": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-022": {
+   "planted": "wrong cost used",
+   "NextStep": "1. Check the cost used"
+  },
+  "R-023": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-024": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-025": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-026": {
+   "planted": "low price, new customer",
+   "NextStep": "3. Question the price"
+  },
+  "R-027": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-028": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-029": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-030": {
+   "planted": "low price, new customer",
+   "NextStep": "3. Question the price"
+  },
+  "R-031": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-032": {
+   "planted": "low price, regular customer",
+   "NextStep": "2. Review the customer"
+  },
+  "R-033": {
+   "planted": "thin history",
+   "NextStep": "4. Check the data"
+  },
+  "R-034": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-035": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-036": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-037": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-038": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-039": {
+   "planted": "wrong cost used",
+   "NextStep": "1. Check the cost used"
+  },
+  "R-040": {
+   "planted": "low price, regular customer",
+   "NextStep": "2. Review the customer"
+  },
+  "R-041": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-042": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-043": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-044": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-045": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-046": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-047": {
+   "planted": "low price, regular customer",
+   "NextStep": "2. Review the customer"
+  },
+  "R-048": {
+   "planted": "low price, new customer",
+   "NextStep": "3. Question the price"
+  },
+  "R-049": {
+   "planted": "high price, new customer",
+   "NextStep": "3. Question the price"
+  },
+  "R-050": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-051": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-052": {
+   "planted": "high price, new customer",
+   "NextStep": "3. Question the price"
+  },
+  "R-053": {
+   "planted": "wrong cost used",
+   "NextStep": "1. Check the cost used"
+  },
+  "R-054": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-055": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-056": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-057": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-058": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-059": {
+   "planted": "low price, new customer",
+   "NextStep": "3. Question the price"
+  },
+  "R-060": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-061": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-062": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-063": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-064": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-065": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-066": {
+   "planted": "low price, regular customer",
+   "NextStep": "2. Review the customer"
+  },
+  "R-067": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-068": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-069": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-070": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-071": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-072": {
+   "planted": "thin history",
+   "NextStep": "4. Check the data"
+  },
+  "R-073": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-074": {
+   "planted": "low price, regular customer",
+   "NextStep": "2. Review the customer"
+  },
+  "R-075": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-076": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-077": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-078": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-079": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-080": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-081": {
+   "planted": "low price, new customer",
+   "NextStep": "3. Question the price"
+  },
+  "R-082": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-083": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-084": {
+   "planted": "low price, new customer",
+   "NextStep": "3. Question the price"
+  },
+  "R-085": {
+   "planted": "low price, regular customer",
+   "NextStep": "2. Review the customer"
+  },
+  "R-086": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-087": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-088": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-089": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-090": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-091": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-092": {
+   "planted": "low price, regular customer",
+   "NextStep": "2. Review the customer"
+  },
+  "R-093": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-094": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-095": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-096": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-097": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-098": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-099": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-100": {
+   "planted": "low price, regular customer",
+   "NextStep": "2. Review the customer"
+  },
+  "R-101": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-102": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-103": {
+   "planted": "high price, new customer",
+   "NextStep": "3. Question the price"
+  },
+  "R-104": {
+   "planted": "wrong cost used",
+   "NextStep": "1. Check the cost used"
+  },
+  "R-105": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-106": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-107": {
+   "planted": "low price, regular customer",
+   "NextStep": "2. Review the customer"
+  },
+  "R-108": {
+   "planted": "high price, new customer",
+   "NextStep": "3. Question the price"
+  },
+  "R-109": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-110": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-111": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-112": {
+   "planted": "thin history",
+   "NextStep": "4. Check the data"
+  },
+  "R-113": {
+   "planted": "thin history",
+   "NextStep": "4. Check the data"
+  },
+  "R-114": {
+   "planted": "wrong cost used",
+   "NextStep": "1. Check the cost used"
+  },
+  "R-115": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-116": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-117": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-118": {
+   "planted": "nothing wrong",
+   "NextStep": "Nothing to check"
+  },
+  "R-119": {
+   "planted": "wrong cost used",
+   "NextStep": "1. Check the cost used"
+  },
+  "R-120": {
+   "planted": "thin history",
+   "NextStep": "4. Check the data"
+  }
+ }
+}

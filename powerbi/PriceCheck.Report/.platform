@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "PriceCheck"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "29161a78-bc2b-4b6b-b484-8c4516fbbe79"
+  }
+}

@@ -1,0 +1,87 @@
+table Sales
+	lineageTag: 1a94e710-4b51-415f-9593-28a34b803de1
+
+	measure 'Average sold price' = AVERAGE ( Sales[UnitPrice] )
+		formatString: #,0.00
+		lineageTag: 18a9097d-547c-4e37-9694-fafe7e0dd6b5
+
+	measure 'Sales lines' = COUNTROWS ( Sales )
+		formatString: 0
+		lineageTag: f31e8eac-f989-467b-aeb5-a9e0398bc2e2
+
+	measure 'Units sold' = SUM ( Sales[Quantity] )
+		formatString: #,0
+		lineageTag: 02a547c6-7ece-42d1-a329-423c45d35968
+
+	measure 'Sales value' = SUMX ( Sales, Sales[Quantity] * Sales[UnitPrice] )
+		formatString: #,0
+		lineageTag: 4755c583-bedd-4a63-8a57-c57ff0766f86
+
+	measure 'Last sale' = MAX ( Sales[SaleDate] )
+		formatString: d mmm yyyy
+		lineageTag: d93852f4-27c9-453f-a7d9-ca62211dbf15
+
+	column SaleID
+		dataType: string
+		lineageTag: 04ecfc9d-89bb-4852-ac38-5675bb338921
+		summarizeBy: none
+		sourceColumn: SaleID
+
+	column SaleDate
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: b40e2479-ff50-4bea-9121-68d1b32e7f1e
+		summarizeBy: none
+		sourceColumn: SaleDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column PartNo
+		dataType: string
+		lineageTag: 25d6eb5a-a583-4261-8fa5-e49e5d0ff7c0
+		summarizeBy: none
+		sourceColumn: PartNo
+
+	column CustomerID
+		dataType: string
+		lineageTag: d288f90e-1c49-4581-a30c-11a4c805abbc
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: 661fa4eb-0b3c-45b4-8e54-37125ee97ba5
+		summarizeBy: none
+		sourceColumn: Quantity
+
+	column UnitPrice
+		dataType: double
+		formatString: #,0.00
+		lineageTag: aa2dcb43-6af5-496f-b89b-9a4cda5fd8a5
+		summarizeBy: none
+		sourceColumn: UnitPrice
+
+	column SaleMonth
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: a3f208be-3c78-4251-a617-ebd7f651746a
+		summarizeBy: none
+		sourceColumn: SaleMonth
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Sales = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "sales.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"SaleID", type text}, {"SaleDate", type date}, {"PartNo", type text}, {"CustomerID", type text}, {"Quantity", Int64.Type}, {"UnitPrice", type number}}, "en-US"),
+				    NoRepeats = Table.Distinct(Typed, {"SaleID"}),
+				    WithPrice = Table.SelectRows(NoRepeats, each [UnitPrice] <> null and [UnitPrice] > 0),
+				    WithMonth = Table.AddColumn(WithPrice, "SaleMonth", each Date.StartOfMonth([SaleDate]), type date)
+				in
+				    WithMonth
+

@@ -1,0 +1,32 @@
+table Parts
+	lineageTag: d133a388-83c8-4cc0-a34a-b39a206b8069
+
+	column PartNo
+		dataType: string
+		lineageTag: e76824b1-d546-4534-a380-a959d1caa411
+		summarizeBy: none
+		sourceColumn: PartNo
+
+	column PartName
+		dataType: string
+		lineageTag: 87176b46-45aa-4fe8-a2fe-be3768b2a04f
+		summarizeBy: none
+		sourceColumn: PartName
+
+	column Category
+		dataType: string
+		lineageTag: 502df511-be30-443c-a3c6-c8eb5a734338
+		summarizeBy: none
+		sourceColumn: Category
+
+	partition Parts = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "parts.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"PartNo", type text}, {"PartName", type text}, {"Category", type text}}, "en-US")
+				in
+				    Typed
+
