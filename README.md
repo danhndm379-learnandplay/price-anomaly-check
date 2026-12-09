@@ -85,6 +85,6 @@ python check_report.py
 
 ## AI statement
 
-At work, as a trainee, I helped improve a Power BI price-check tool. An AI assistant helped with the DAX, and a lot of the work was my own, because the assistants of early 2025 were not very good at it. I did not set the flagging rules or build the whole tool.
+At work, as a trainee, I helped improve a Power BI price-check tool. An AI assistant helped with the DAX, and a lot of the work was still my own, because AI tools were less capable then. I did not set the flagging rules or build the whole tool.
 
 For this public demo, I described the checks a person makes, and an AI assistant built the made-up data, the model, the DAX, the report, the checks and this write-up. The demo is new work and holds nothing from any employer.
